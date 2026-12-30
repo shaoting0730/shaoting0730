@@ -50,7 +50,7 @@ I am shaoting who is a developer from China. <br/> ![](https://moe-counter.glitc
       <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=shaoting0730&repo=ai_learn" alt="Ai学习历程" />
     </a>
      <a href="https://github.com/shaoting0730/rust-learn">
-      <img src="https://github.com/shaoting0730/rust-learn" alt="rust学习历程" />
+      <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=shaoting0730&repo=rust-learn" alt="rust学习历程" />
     </a>
   </div>
 </div>
